@@ -4,14 +4,14 @@
   </a>
 </h1>
 <h2 align="center">
-  Self-host anything in the browser.
+  Your files, notes and apps, on your own devices.
 </h2>
 <p align="center">
-  Local-first apps on a portable Go + WebAssembly + TypeScript stack.<br/>
-  Open source. Cloud optional.
+  Private, works offline, and syncs between your devices.<br/>
+  Free and open source. No account needed.
 </p>
 <p align="center">
-  <a href="https://github.com/s4wave/spacewave"><b>Get Spacewave →</b></a>
+  <a href="https://spacewave.app"><b>Open Spacewave →</b></a>
 </p>
 <p align="center" style="margin-top: 5px">
   <a href="https://discord.gg/KJutMESRsT">
@@ -19,64 +19,42 @@
   </a>
 </p>
 
-## 🚀 [Spacewave][spacewave]
+## [Spacewave][spacewave]
 
-**Self-host anything in the browser.** Local-first apps with optional cloud
-sync, running natively or in the browser.
+Spacewave is a private place for your files, notes and apps. Open it in your
+browser and start right away, with no account and no server to set up.
 
-- 🌐 **Local-first** Apps run in the browser against an OPFS-backed object store
-- ☁️ **Optional cloud** Fast cross-device sync and backup on Cloudflare
-- 🦫 **Portable** Same Go code runs as WASM in the browser and natively as a CLI
-- 🧩 **Composable** ObjectTypes, plugins, and packfile-based content addressing
+- **Yours**: Your data stays on your devices, or wherever you choose to keep it
+- **Private**: Everything is end-to-end encrypted
+- **Works offline**: Keep working without an internet connection
+- **In sync**: Your devices connect directly to each other to stay up to date
+- **Better together**: Invite people to a Space and work on it together, live
+- **Free and open source**: Add paid cloud storage only if you want it
 
-[**Get started with Spacewave →**][spacewave]
+[**Open Spacewave →**][spacewave]
+[**View the source code →**][spacewave-code]
 
-[spacewave]: https://github.com/s4wave/spacewave
+[spacewave]: https://spacewave.app
+[spacewave-code]: https://github.com/s4wave/spacewave
 
-## [ocpipe]
-
-Build LLM pipelines with [OpenCode] and [Zod].
-
-- **Type-safe** Define inputs and outputs with Zod schemas
-- **Modular** Compose modules into complex pipelines
-- **Checkpoints** Resume from any step
-- **Multi-model** Works with 75+ providers through OpenCode
-
-```typescript
-const Greet = signature({
-  doc: "Generate a greeting.",
-  inputs: { name: field.string("Name to greet") },
-  outputs: { greeting: field.string("The greeting") },
-});
-
-const result = await pipeline.run(module(Greet), { name: "World" });
-```
-
-[Get started][ocpipe] · [OpenCode Discord][discord]
-
-[ocpipe]: https://github.com/s4wave/ocpipe
-[OpenCode]: https://github.com/sst/opencode
-[Zod]: https://zod.dev
-[discord]: https://discord.gg/opencode
-
-## 🏗️ Projects
+## Projects
 
 Spacewave is built on the App Stack below. Get started building your own
 application on the stack with [the project template]!
 
 [the project template]: https://github.com/aperturerobotics/template
 
-### 🧱 App Stack
+### App Stack
 
 - [**ControllerBus**][controllerbus] - Dynamically configurable communicating control loops
 - [**Bifrost**][bifrost] - Cross-platform networking engine with pluggable transports
 - [**goscript**][goscript] - Transpile Go to TypeScript
-- [**ocpipe**][ocpipe-link] - Build LLM pipelines with OpenCode and Zod
+- [**ocpipe**][ocpipe] - Build LLM pipelines with OpenCode and Zod
 
 [controllerbus]: https://github.com/aperturerobotics/controllerbus
 [bifrost]: https://github.com/aperturerobotics/bifrost
 [goscript]: https://github.com/s4wave/goscript
-[ocpipe-link]: https://github.com/s4wave/ocpipe
+[ocpipe]: https://github.com/s4wave/ocpipe
 
 ### <img src="https://raw.githubusercontent.com/skiffos/SkiffOS/master/resources/images/skiff-icon.png" alt="SkiffOS logo" width="28" height="28" style="vertical-align: bottom"/> SkiffOS
 
@@ -88,7 +66,7 @@ distribution or application in lightweight containers on embedded hardware.
 [SkiffOS]: https://github.com/skiffos/skiffos
 [Buildroot]: https://buildroot.org
 
-### 🪶 Lightweight Protobuf
+### Lightweight Protobuf
 
 These are lightweight reflection-free code-generation based implementations of
 Protobuf designed to optimize binary size and performance, especially for
@@ -111,7 +89,7 @@ base proto2 and proto3 spec including RPCs to simplify the implementation.
 [protobuf-es]: https://github.com/bufbuild/protobuf-es
 [protobuf-go]: https://github.com/protocolbuffers/protobuf-go
 
-### 🔌 QuickJS WASI Reactor
+### QuickJS WASI Reactor
 
 Run [QuickJS-NG] JavaScript engine in Go and TypeScript using the WASI reactor model for re-entrant execution:
 
@@ -124,7 +102,7 @@ Run [QuickJS-NG] JavaScript engine in Go and TypeScript using the WASI reactor m
 [quickjs]: https://github.com/paralin/quickjs
 [go-quickjs-wasi]: https://github.com/paralin/go-quickjs-wasi
 
-### 📚 Libraries
+### Libraries
 
 Common Go/TypeScript libraries:
 
@@ -156,7 +134,7 @@ Lightweight / modified forks of other libraries:
 [util]: https://github.com/aperturerobotics/util
 [common]: https://github.com/aperturerobotics/common
 
-## 🙋 Support
+## Support
 
 Please open a [GitHub issue][github-issue] with any questions / issues / suggestions.
 
