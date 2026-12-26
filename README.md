@@ -49,12 +49,10 @@ application on the stack with [the project template]!
 - [**ControllerBus**][controllerbus] - Dynamically configurable communicating control loops
 - [**Bifrost**][bifrost] - Cross-platform networking engine with pluggable transports
 - [**goscript**][goscript] - Transpile Go to TypeScript
-- [**ocpipe**][ocpipe] - Build LLM pipelines with OpenCode and Zod
 
 [controllerbus]: https://github.com/aperturerobotics/controllerbus
 [bifrost]: https://github.com/aperturerobotics/bifrost
 [goscript]: https://github.com/s4wave/goscript
-[ocpipe]: https://github.com/s4wave/ocpipe
 
 ### <img src="https://raw.githubusercontent.com/skiffos/SkiffOS/master/resources/images/skiff-icon.png" alt="SkiffOS logo" width="28" height="28" style="vertical-align: bottom"/> SkiffOS
 
