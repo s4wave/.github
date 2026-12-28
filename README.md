@@ -127,6 +127,7 @@ Common Go/TypeScript libraries:
 Lightweight / modified forks of other libraries:
 
 - [**Cayley**][cayley] - Go Graph database forked from [cayleygraph]
+- [**cli**][cli] - Reflection-free command-line app library for Go, forked from [urfave/cli]
 - [**FlexLayout**][flex-layout] - Interactive drag/drop layout manager for React
 - [**fastjson**][fastjson] - Reflection-free json parser and validator
 - [**go-brotli-decoder**][go-brotli-decoder] - Pure Go Brotli decompressor
@@ -135,6 +136,8 @@ Lightweight / modified forks of other libraries:
 - [**json-iterator-lite**][json-iterator-lite] - Minimal and fast reflection-free json marshal and unmarshal for Go
 
 [cayley]: https://github.com/aperturerobotics/cayley
+[cli]: https://github.com/aperturerobotics/cli
+[urfave/cli]: https://github.com/urfave/cli
 [fastjson]: https://github.com/aperturerobotics/fastjson
 [flex-layout]: https://github.com/aperturerobotics/flex-layout
 [go-brotli-decoder]: https://github.com/aperturerobotics/go-brotli-decoder
