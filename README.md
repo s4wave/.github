@@ -54,7 +54,7 @@ application on the stack with [the project template]!
 [controllerbus]: https://github.com/aperturerobotics/controllerbus
 [bifrost]: https://github.com/aperturerobotics/bifrost
 [goscript]: https://github.com/s4wave/goscript
-[isojs]: https://github.com/aperturerobotics/IsoJS
+[isojs]: https://github.com/s4wave/IsoJS
 
 ### <img src="https://raw.githubusercontent.com/skiffos/SkiffOS/master/resources/images/skiff-icon.png" alt="SkiffOS logo" width="28" height="28" style="vertical-align: bottom"/> SkiffOS
 
@@ -106,12 +106,14 @@ Run [QuickJS-NG] JavaScript engine in Go and TypeScript using the WASI reactor m
 
 Libraries for the [Blood] programming language:
 
+- [**BloodJS**][bloodjs] - Confined JavaScript isolates in pure Blood
 - [**blood-webrtc**][blood-webrtc] - WebRTC data channels and media, ported from [Pion]
 - [**blood-crypto**][blood-crypto] - Cryptography and TLS bindings to libsodium, rustls, BoringSSL, OpenSSL, and Web Crypto
 - [**blood-cli**][blood-cli] - Build command-line apps with nested commands, typed flags, and shell completion
 
 [Blood]: https://blood-lang.org
 [Pion]: https://github.com/pion/webrtc
+[bloodjs]: https://github.com/s4wave/BloodJS
 [blood-webrtc]: https://github.com/s4wave/blood-webrtc
 [blood-crypto]: https://github.com/s4wave/blood-crypto
 [blood-cli]: https://github.com/aperturerobotics/blood-cli
